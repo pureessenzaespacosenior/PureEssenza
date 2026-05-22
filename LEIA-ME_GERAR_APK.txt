@@ -1,0 +1,21 @@
+PURE ESSENZA - APP ANDROID DE PRECIFICAÇÃO
+
+Este pacote é um projeto Android Studio pronto para gerar APK.
+
+COMO GERAR O APK:
+
+1. Instale o Android Studio.
+2. Abra o Android Studio.
+3. Clique em: File > Open.
+4. Selecione a pasta: PureEssenzaPrecificacao_AndroidStudio.
+5. Aguarde o Gradle sincronizar.
+6. Clique em: Build > Build Bundle(s) / APK(s) > Build APK(s).
+7. Ao finalizar, clique em: locate.
+8. O APK ficará normalmente em:
+   app/build/outputs/apk/debug/app-debug.apk
+
+OBSERVAÇÃO:
+- Este app funciona offline.
+- Ele usa WebView Android com a calculadora de precificação embutida.
+- Não depende de internet para abrir.
+- Para publicar na Play Store, será necessário gerar versão release assinada.
